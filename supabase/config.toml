@@ -1,0 +1,5 @@
+# Supabase local / CLI config
+# See: https://supabase.com/docs/guides/cli/config
+
+[functions.contact-notification]
+verify_jwt = false
